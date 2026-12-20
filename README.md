@@ -10,9 +10,9 @@
 
 <!-- Social buttons: replace the Website / LinkedIn / Twitter URLs with yours -->
 <p align="center">
-  <a href="https://YOUR-WEBSITE.com"><img src="https://img.shields.io/badge/Website-0d1117?style=flat-square&logo=googlechrome&logoColor=ff1e1e" alt="Website"/></a>
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID/"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=flat-square" alt="LinkedIn"/></a>
-  <a href="https://twitter.com/YOUR-TWITTER-HANDLE"><img src="https://img.shields.io/badge/Twitter-0d1117?style=flat-square&logo=x&logoColor=ff1e1e" alt="Twitter"/></a>
+  <a href="https://sakethgg.github.io/"><img src="https://img.shields.io/badge/Website-0d1117?style=flat-square&logo=googlechrome&logoColor=ff1e1e" alt="Website"/></a>
+  <a href="https://www.linkedin.com/in/saketh-vegesna/"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=flat-square" alt="LinkedIn"/></a>
+  <a href="https://x.com/SakethGG"><img src="https://img.shields.io/badge/Twitter-0d1117?style=flat-square&logo=x&logoColor=ff1e1e" alt="Twitter"/></a>
   <a href="https://github.com/SakethGG?tab=followers"><img src="https://img.shields.io/github/followers/SakethGG?label=Follow&style=flat-square&logo=github&color=ff1e1e&labelColor=b30000" alt="Follow"/></a>
 </p>
 
